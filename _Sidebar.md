@@ -1,0 +1,1 @@
+APACGAMONDE Git; APACGAMONDE, All Rights Reserved.
